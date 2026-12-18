@@ -2,7 +2,7 @@
 
 # Hi, I'm Mohamed Adib Shaikh 👋
 
-**AI/ML Engineer & Core Backend Developer** · *M.Tech in AI, VNIT Nagpur*  
+**AI/ML Engineer & Core Backend Developer** · **M.Tech in AI, VNIT Nagpur**  
 Building deployable, explainable, and privacy-preserving AI systems — from medical imaging to local-first LLM/RAG pipelines.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamed--adib--shaikh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-adib-shaikh/)
