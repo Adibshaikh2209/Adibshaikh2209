@@ -94,7 +94,7 @@ Building deployable, explainable, and privacy-preserving AI systems — from med
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Also working with:** Explainable AI (`Grad-CAM++`, `SHAP`, `LIME`) · Vector DBs (`ChromaDB`, `Pinecone`) · `MS-SQL` · Industrial IoT (`SCADA`, `Modbus`, `TCP/IP`)
+**Also working with:** Explainable AI (`Grad-CAM++`, `SHAP`, `LIME`) · Vector DBs (`ChromaDB`, `Pinecone`, `FAISS`) · `MS-SQL` · Industrial IoT (`SCADA`, `Modbus`, `TCP/IP`)
 
 ---
 
