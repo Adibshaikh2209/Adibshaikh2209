@@ -2,7 +2,7 @@
 
 # Hi, I'm Mohamed Adib Shaikh 👋
 
-**AI/ML Engineer & Core Backend Developer** · **M.Tech in AI, VNIT Nagpur**  
+**AI/ML Engineer & Core Backend Developer** · **M.Tech in Applied AI, Visvesvaraya National Institute of Technology (VNIT), Nagpur**  
 Building deployable, explainable, and privacy-preserving AI systems — from medical imaging to local-first LLM/RAG pipelines.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamed--adib--shaikh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-adib-shaikh/)
@@ -17,7 +17,7 @@ Building deployable, explainable, and privacy-preserving AI systems — from med
 ### 👨‍💻 About Me
 
 - 🎓 **Education:**
-- M.Tech in Applied AI from **VNIT Nagpur** (2024–2026)
+- M.Tech in Applied AI from **Visvesvaraya National Institute of Technology (VNIT), Nagpur** (2024–2026)
 - B.E. in Electronics & Telecommunication from **M.H. Saboo Siddik College of Engineering, Mumbai** (2018–2022)
 - 🔬 **Research Focus:** Medical imaging diagnostics, ordinal learning, federated learning, and Explainable AI (Grad-CAM++, SHAP, LIME)
 - 🛠️ **Engineering Approach:** Local-first, privacy-preserving AI stacks wrapped into interactive **Streamlit / Gradio / Flask** apps and **Dockerized** APIs
